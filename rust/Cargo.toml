@@ -7,7 +7,7 @@ edition = "2021"
 crate-type = ["cdylib", "staticlib"]
 
 [dependencies]
-flutter_rust_bridge = "=2.13.0"
+flutter_rust_bridge = "=2.12.0"
 image = "0.25.10"
 rayon = "1.10"
 tract-onnx = "0.23.10"
